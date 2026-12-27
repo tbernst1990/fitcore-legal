@@ -1,2 +1,2 @@
 # fitcore-legal
-FitCore privacy policy and waiver
+Strivana privacy policy and waiver
